@@ -1,0 +1,26 @@
+{
+  "name": "shogun-iframechat",
+  "version": "1.0.1",
+  "description": "decentralized iframe chat",
+  "keywords": [
+    "iframe",
+    "gundb",
+    "chat",
+    "decentralized"
+  ],
+  "homepage": "https://github.com/scobru/shogun-iframechat#readme",
+  "bugs": {
+    "url": "https://github.com/scobru/shogun-iframechat/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scobru/shogun-iframechat.git"
+  },
+  "license": "ISC",
+  "author": "scobru",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
